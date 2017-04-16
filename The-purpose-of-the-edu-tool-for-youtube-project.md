@@ -1,0 +1,3 @@
+As many knows, Youtube can be used as a educational resources, because it provides a lot of lectures from top universities and home-maded courses. The main problem is that you need to remember what last video have you watched(primarily because youtube marks video for you as 'watched' even if you watch the video for several seconds). Also, you need to remember how good or bad have you understood the video, so you can return to the video later. Also, I prefer to make some notes of important things on lecture, but youtube hasn't the functionality build-in. 
+
+The edu-tool-for-youtube project aims to solve all this problem providing the web-based application. 
