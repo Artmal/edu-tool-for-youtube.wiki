@@ -5,6 +5,6 @@
 * [What technologies are used?](https://github.com/Artmal/edu-tool-for-youtube/wiki/Technologies-that-are-used-in-the-edu-tool-for-youtube-project)
 
 ## Getting started on Windows
-* Creating database
+* Creating MySQL database
 * Cloning project
 * Configuring Tomcat in IntelliJ IDEA
