@@ -1,0 +1,3 @@
+After running project in Intellij Idea your browser will open login page of the site. You need to choose `Create an account` option. 
+
+After creating account you will be redirected to home page. To add playlist you need to type what subject this playlist belongs to and link of the playlist's page(NOTE: link should be exactly from playlist page, not video page that belongs to playlist) like `https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q`.
