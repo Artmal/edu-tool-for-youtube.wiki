@@ -12,7 +12,7 @@ If you don't have the connection, you need to create it. Connection properties s
 
 
 
-Now you need set up environment for executing queries. Press CTRL + T. It will open new Query Tab:
+Now you need to set up environment for executing queries. Press CTRL + T. It will open new Query Tab:
 ![](https://2.downloader.disk.yandex.ua/disk/e07fa678b476cbfc758ec81e87b82075c12d64ac1a022536e670aba04c3e00b8/58fdc515/Me2cSRQnbrpvy9C-NizggSes0TbJGhmgnqqXwrkoDopKoybATljb9wWIishPxFdbrm9mCATuPBtTv8INvXauFw%3D%3D?uid=0&filename=Screenshot%202017-04-24%2008.26.50.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=48663&hid=22e6f6044369b3999ca8a80f74fcc18a&media_type=image&tknv=v2&etag=4ecb6beb12595dfefabe91474fe1e6e0)
 
 Then you need to create database for the project. You need to execute the following query: 
