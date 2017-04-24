@@ -8,3 +8,4 @@
 * [Creating MySQL database](https://github.com/Artmal/edu-tool-for-youtube/wiki/Creating-MySQL-database)
 * [Forking and cloning edu-tool-for-youtube project](https://github.com/Artmal/edu-tool-for-youtube/wiki/Forking-and-cloning-edu-tool-for-youtube-project)
 * [Configuring Tomcat in IntelliJ IDEA](https://github.com/Artmal/edu-tool-for-youtube/wiki/Configuring-Tomcat-in-IntelliJ-IDEA)
+* Creating account and preparing for using the service
