@@ -6,5 +6,5 @@
 
 ## Getting started on Windows
 * [Creating MySQL database](https://github.com/Artmal/edu-tool-for-youtube/wiki/Creating-MySQL-database)
-* Cloning project
+* Forking and cloning edu-tool-for-youtube project
 * Configuring Tomcat in IntelliJ IDEA
